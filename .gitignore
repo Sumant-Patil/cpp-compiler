@@ -1,0 +1,11 @@
+build/
+.vscode/
+.idea/
+
+*.o
+*.obj
+*.exe
+*.out
+
+cmake-build-debug/
+cmake-build-release/
